@@ -9,7 +9,7 @@
 Meetings are essential, but reviewing recordings and notes is time-consuming and often inefficient. Quick Recap solves this problem by providing personalized, AI-powered summaries of meetings, saving users time and maximizing the value of meeting content.
 Its a web application for enhanced meeting productivity that provides personalized summaries of meeting recordings. It employs natural language processing (NLP) for summary generation. It highlights the most relevant information based on user profiles. It also enables users to quickly grasp key takeaways without reviewing lengthy recordings.
 
-[Project Description as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/wiki) | [Project Description as Word Document](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+[Project Description as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Project%20Description/Project%20Description.pdf) | [Project Description as Word Document](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Project%20Description/Project%20Description.docx)
 
 ***
 
@@ -17,7 +17,7 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Naveen Nayak<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Naveen%20Nayak.png" width="250"><br />Naveen Nayak<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Navya Nayak<br/>(<a href="mailto:student pace email id">nn09335n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">navyanayak1898@gmail.com</a>) <br/> Scrum Master/ML Engineer</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Madhu Kiran<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
   </tr>
@@ -76,7 +76,7 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 0
 
-1. [Watch Deliverable 0 Presentation Video](https://youtu.be/Tt9SGsw_h6U) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)]
+1. [Watch Deliverable 0 Retrospective Video](https://youtu.be/Tt9SGsw_h6U) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)]
 
 ***
 
