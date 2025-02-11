@@ -18,14 +18,14 @@ Its a web application for enhanced meeting productivity that provides personaliz
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Naveen%20Nayak.png" width="250"><br />Naveen Nayak<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Navya Nayak<br/>(<a href="mailto:student pace email id">nn09335n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">navyanayak1898@gmail.com</a>) <br/> Scrum Master/ML Engineer</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Madhu Kiran<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Navya%20Nayak.png" width="250"><br />Navya Nayak<br/>(<a href="mailto:student pace email id">nn09335n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">navyanayak1898@gmail.com</a>) <br/> Scrum Master/ML Engineer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Madhu%20Kiran.png" width="250"><br />Madhu Kiran<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Saranya Chandu<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Aakruthi Reddy<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Brunai Kunchala<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
-<td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Vishwas Mamidi<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>  
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Saranya%20Chandu.png" width="250"><br />Saranya Chandu<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Aakruthi%20Reddy.png" width="250"><br />Aakruthi Reddy<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Brunai%20Kunchala.png" width="250"><br />Brunai Kunchala<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
+<td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Vishwas%20Mamidi.png" width="250"><br />Vishwas Mamidi<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>  
 </tr>
 </table>
 
@@ -42,7 +42,7 @@ An overview of how you are going to implement this project goes here
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-<td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/><br>AWS</br></td>
+<td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Technologies_and%20_Algorithms/Firebase.jpg" title="Firebase" alt="Firebase" width="120" height="120"/><br>Firebase</br></td>
 <td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" title="Canva" alt="canva" width="120" height="120"/><br>Canva</br></td>
 </tr>
 </table>
