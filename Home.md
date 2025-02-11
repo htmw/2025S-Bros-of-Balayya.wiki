@@ -43,7 +43,12 @@ An overview of how you are going to implement this project goes here
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
 <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Technologies_and%20_Algorithms/Firebase.jpg" title="Firebase" alt="Firebase" width="120" height="120"/><br>Firebase</br></td>
-<td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" title="Canva" alt="canva" width="120" height="120"/><br>Canva</br></td>
+<td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Technologies_and%20_Algorithms/GCP.jpg" title="GCP" alt="GCP" width="120" height="120"/><br>GCP</br></td>
+<td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Technologies_and%20_Algorithms/googlecollab.jpg" title="Collab" alt="Collab" width="120" height="120"/><br>Collab</br></td>
+<td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Technologies_and%20_Algorithms/javascript.jpg" title="javascript" alt="javascript" width="120" height="120"/><br>JavaScript</br></td>
+<td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Technologies_and%20_Algorithms/jira.jpg" title="jira" alt="jira" width="120" height="120"/><br>Jira</br></td>
+<td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Technologies_and%20_Algorithms/node.jpg" title="node" alt="node" width="120" height="120"/><br>Node</br></td>
+<td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Technologies_and%20_Algorithms/python.jpg" title="python" alt="python" width="120" height="120"/><br>Python</br></td>
 </tr>
 </table>
 
@@ -68,7 +73,7 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 0
 
-1. [Sprint 0 Completed Tasks]()
+1. [Sprint 0 Completed Tasks](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%200%20Completed%20Task.png)
 
 ***
 
@@ -76,7 +81,7 @@ For icons please refer - https://devicon.dev
 
 ### Sprint 0
 
-1. [Watch Deliverable 0 Retrospective Video](https://youtu.be/Tt9SGsw_h6U) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)]
+1. [Watch Deliverable 0 Retrospective Video](https://youtu.be/Tt9SGsw_h6U) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Retrospectives/Sprint%200%20Retrospective.mp4)]
 
 ***
 
@@ -91,8 +96,8 @@ For icons please refer - https://devicon.dev
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Personas/Persona%201.png)
 <br/>
-[Persona 2]()
+[Persona 2](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Personas/Persona%202.png)
 <br/> 
-[Persona 3]()
+[Persona 3](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Personas/Persona%203.png)
