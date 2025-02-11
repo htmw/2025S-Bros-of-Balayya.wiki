@@ -1,1 +1,98 @@
-# Welcome to the 2025S-Bros-of-Balayya wiki!
+# Quick Recap - Pace University Capstone Project
+
+<br>Team email: [quickrecap.team2@gmail.com](mailto:quickrecap.team2@gmail.com)
+<br>Send email to team members: [quick-recap@googlegroups.com](mailto:quick-recap@googlegroups.com)
+***
+
+## Project Description
+
+Meetings are essential, but reviewing recordings and notes is time-consuming and often inefficient. Quick Recap solves this problem by providing personalized, AI-powered summaries of meetings, saving users time and maximizing the value of meeting content.
+Its a web application for enhanced meeting productivity that provides personalized summaries of meeting recordings. It employs natural language processing (NLP) for summary generation. It highlights the most relevant information based on user profiles. It also enables users to quickly grasp key takeaways without reviewing lengthy recordings.
+
+[Project Description as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/wiki) | [Project Description as Word Document](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+
+***
+
+## Team Members
+
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Naveen Nayak<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Navya Nayak<br/>(<a href="mailto:student pace email id">nn09335n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">navyanayak1898@gmail.com</a>) <br/> Scrum Master/ML Engineer</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Madhu Kiran<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
+  </tr>
+  <tr>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Saranya Chandu<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Aakruthi Reddy<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Brunai Kunchala<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
+<td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Vishwas Mamidi<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>  
+</tr>
+</table>
+
+***
+
+## Project Design
+
+
+An overview of how you are going to implement this project goes here
+
+***
+
+### Languages and Tools
+
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+<td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/><br>AWS</br></td>
+<td align="center" valign="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" title="Canva" alt="canva" width="120" height="120"/><br>Canva</br></td>
+</tr>
+</table>
+
+For icons please refer - https://devicon.dev 
+ 
+***
+
+
+# CS691 - Spring 2025 Deliverables
+
+
+## Presentations
+
+### Sprint 0
+0. [Watch Deliverable 0 Presentation Video](https://youtu.be/8EK6BaQjtlw) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)]
+<br />0a. [View Deliverable 0 Presentation Slides as PDF]()
+<br />0b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+
+***
+
+## Sprint Burndown Charts and Completed Tasks
+
+### Sprint 0
+
+1. [Sprint 0 Completed Tasks]()
+
+***
+
+## Sprint Retrospectives
+
+### Sprint 0
+
+1. [Watch Deliverable 0 Presentation Video](https://youtu.be/Tt9SGsw_h6U) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)]
+
+***
+
+## Team Working Agreement
+
+[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+
+
+***
+
+
+## Additional Project Artifacts
+
+### Product Personas
+[Persona 1]()
+<br/>
+[Persona 2]()
+<br/> 
+[Persona 3]()
