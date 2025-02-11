@@ -58,9 +58,9 @@ For icons please refer - https://devicon.dev
 ## Presentations
 
 ### Sprint 0
-0. [Watch Deliverable 0 Presentation Video](https://youtu.be/8EK6BaQjtlw) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)]
-<br />0a. [View Deliverable 0 Presentation Slides as PDF]()
-<br />0b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+0. [Watch Deliverable 0 Presentation Video](https://youtu.be/8EK6BaQjtlw) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Presentations/Sprint%200%20Presentation.mp4)]
+<br />0a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap.pdf)
+<br />0b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 ***
 
