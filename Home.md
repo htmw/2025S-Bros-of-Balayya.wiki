@@ -83,7 +83,7 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ## Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Team%20Working%20Agreement/Team%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Team%20Working%20Agreement/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 
 ***
