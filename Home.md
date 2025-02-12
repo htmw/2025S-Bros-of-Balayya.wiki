@@ -31,13 +31,6 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ***
 
-# Project Design
-
-
-An overview of how you are going to implement this project goes here
-
-***
-
 # Languages and Tools
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
