@@ -19,13 +19,13 @@ Its a web application for enhanced meeting productivity that provides personaliz
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Naveen%20Nayak.png" width="250"><br />Naveen Nayak<br/>(<a href="mailto:student pace email id">nn20631n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Team Lead/Backend Engineer</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Navya%20Nayak.png" width="250"><br />Navya Nayak<br/>(<a href="mailto:student pace email id">nn09335n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">navyanayak1898@gmail.com</a>) <br/> Scrum Master/ML Engineer</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Madhu%20Kiran.png" width="250"><br />Madhu Kiran<br/>(<a href="mailto:student pace email id">mk71734n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Frontend Engineer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Madhu%20Kiran.png" width="250"><br />Madhu Kiran<br/>(<a href="mailto:student pace email id">mk71734n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">madhukommalapati3@gmail.com</a>) <br/> Frontend Engineer</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Saranya%20Chandu.png" width="250"><br />Saranya Chandu<br/>(<a href="mailto:student pace email id">sc25478n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> ML Engineer</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Aakruthi%20Reddy.png" width="250"><br />Aakruthi Reddy<br/>(<a href="mailto:student pace email id">ap56910n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Frontend Engineer</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Brunai%20Kunchala.png" width="250"><br />Brunai Kunchala<br/>(<a href="mailto:student pace email id">bk14736n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Developer</td>
-<td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Vishwas%20Mamidi.png" width="250"><br />Vishwas Mamidi<br/>(<a href="mailto:student pace email id">vm94090n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">naveennayak019@gmail.com</a>) <br/> Developer/ QA</td>  
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Saranya%20Chandu.png" width="250"><br />Saranya Chandu<br/>(<a href="mailto:student pace email id">sc25478n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">saranyachandu23@gmail.com</a>) <br/> ML Engineer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Aakruthi%20Reddy.png" width="250"><br />Aakruthi Reddy<br/>(<a href="mailto:student pace email id">ap56910n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">aakruthi.penthala@gmail.com</a>) <br/> Frontend Engineer</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Brunai%20Kunchala.png" width="250"><br />Brunai Kunchala<br/>(<a href="mailto:student pace email id">bk14736n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">kunchalabrunai121@gmail.com</a>) <br/> Developer</td>
+<td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Team_Members/Vishwas%20Mamidi.png" width="250"><br />Vishwas Mamidi<br/>(<a href="mailto:student pace email id">vm94090n@pace.edu</a>)<br/> (<a href="mailto:student pace email id">mamidivishwas1132@gmail.com</a>) <br/> Developer/ QA</td>  
 </tr>
 </table>
 
@@ -61,10 +61,10 @@ An overview of how you are going to implement this project goes here
 # CS691 - Spring 2025 Deliverables
 
 
-## Presentations
+## Sprint Presentations
 
 ### Sprint 0
-0. [Watch Deliverable 0 Presentation Video](https://youtu.be/8EK6BaQjtlw) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Presentations/Sprint%200%20Presentation.mp4)]
+0. [Watch Deliverable 0 Presentation Video](https://youtu.be/8EK6BaQjtlw) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Presentations/Sprint%200%20Presentation.mp4)
 <br />0a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap.pdf)
 <br />0b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
@@ -82,7 +82,7 @@ An overview of how you are going to implement this project goes here
 
 ### Sprint 0
 
-1. [Watch Deliverable 0 Retrospective Video](https://youtu.be/Tt9SGsw_h6U) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Retrospectives/Sprint%200%20Retrospective.mp4)]
+1. [Watch Deliverable 0 Retrospective Video](https://youtu.be/Tt9SGsw_h6U) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Retrospectives/Sprint%200%20Retrospective.mp4)
 
 ***
 
