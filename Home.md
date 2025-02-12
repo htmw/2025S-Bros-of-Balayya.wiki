@@ -40,6 +40,8 @@ Its a web application for enhanced meeting productivity that provides personaliz
 <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Technologies_and%20_Algorithms/googlecollab.jpg" title="Collab" alt="Collab" width="120" height="120"/><br>Collab</br></td>
 <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Technologies_and%20_Algorithms/javascript.jpg" title="javascript" alt="javascript" width="120" height="120"/><br>JavaScript</br></td>
 <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Technologies_and%20_Algorithms/jira.jpg" title="jira" alt="jira" width="120" height="120"/><br>Jira</br></td>
+</tr>
+  <tr>
 <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Technologies_and%20_Algorithms/node.jpg" title="node" alt="node" width="120" height="120"/><br>Node</br></td>
 <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Technologies_and%20_Algorithms/python.jpg" title="python" alt="python" width="120" height="120"/><br>Python</br></td>
 <td align="center" valign="center"><img src="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Technologies_and%20_Algorithms/react.jpg" title="react" alt="react" width="120" height="120"/><br>React</br></td>
