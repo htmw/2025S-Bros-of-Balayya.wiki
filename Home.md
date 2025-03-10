@@ -63,6 +63,8 @@ Its a web application for enhanced meeting productivity that provides personaliz
 <br />0a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap.pdf)
 <br />0b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
+### Sprint 1
+
 ***
 
 ## Sprint Burndown Charts and Completed Tasks
