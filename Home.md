@@ -64,6 +64,8 @@ Its a web application for enhanced meeting productivity that provides personaliz
 <br />0b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 ### Sprint 1
+1. [Watch Deliverable 1 Presentation Video] | [Click here to download mp4 File]
+<br />1a. [View Deliverable 1 Presentation Slides as PDF]
 
 ***
 
