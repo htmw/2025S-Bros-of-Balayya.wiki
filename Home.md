@@ -64,10 +64,10 @@ Its a web application for enhanced meeting productivity that provides personaliz
 <br />0b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 ### Sprint 1
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=kpHtKOfyXBk) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Presentations/Sprint%200%20Presentation.mp4)
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap.pdf)
-<br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-<br />1c. [Watch Deliverable 1 Project Demo Video](https://www.youtube.com/watch?v=oufjMIN9ado) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Presentations/Sprint%200%20Presentation.mp4)
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=kpHtKOfyXBk) | [Click here to download mp4 File](https://www.youtube.com/watch?v=kpHtKOfyXBk)
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%201.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />1c. [Watch Deliverable 1 Project Demo Video](https://www.youtube.com/watch?v=oufjMIN9ado) | [Click here to download mp4 File](https://www.youtube.com/watch?v=oufjMIN9ado)
 
 ***
 
@@ -91,7 +91,7 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Retrospective Video](https://www.youtube.com/watch?v=3pvhkwKCYTU) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Retrospectives/Sprint%200%20Retrospective.mp4)
+1. [Watch Deliverable 1 Retrospective Video](https://www.youtube.com/watch?v=3pvhkwKCYTU) | [Click here to download mp4 File](https://www.youtube.com/watch?v=3pvhkwKCYTU)
 
 ***
 
@@ -99,7 +99,7 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Sprint Planning Video](https://www.youtube.com/watch?v=fKnWMyxS9eI) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Retrospectives/Sprint%200%20Retrospective.mp4)
+1. [Watch Deliverable 1 Sprint Planning Video](https://www.youtube.com/watch?v=fKnWMyxS9eI) | [Click here to download mp4 File](https://www.youtube.com/watch?v=fKnWMyxS9eI)
 
 ***
 
@@ -112,12 +112,12 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ### Design Diagram
 
-[Architecture Diagram]()<br/>
-[Context Diagram]()<br/>
-[ER Diagram]()<br/>
-[Sequence Diagram]()<br/>
-[State Diagram]()<br/>
-[Class Diagram]()
+[Architecture Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/Architecture%20Diagram.png)<br/>
+[Context Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/Context%20Diagram.png)<br/>
+[ER Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/ER%20Diagram.png)<br/>
+[Sequence Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/Sequence%20Diagram.png)<br/>
+[State Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/State%20Diagram.png)<br/>
+[Class Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/Class%20Diagram.png)
 
 ***
 
@@ -134,8 +134,8 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ### User Stories
 
-[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/User%20Stories.xlsx) | <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
+[View Test Cases PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Testcase.xlsx) | <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Testcase.xlsx">Download Test Cases as Excel Workbook</a>
 
