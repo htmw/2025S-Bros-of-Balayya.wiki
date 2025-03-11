@@ -67,7 +67,7 @@ Its a web application for enhanced meeting productivity that provides personaliz
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/8EK6BaQjtlw) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Presentations/Sprint%200%20Presentation.mp4)
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-<br />1c. [Watch Deliverable 1 Project Demo Video](https://youtu.be/8EK6BaQjtlw) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Presentations/Sprint%200%20Presentation.mp4)
+<br />1c. [Watch Deliverable 1 Project Demo Video](https://www.youtube.com/watch?v=oufjMIN9ado) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Presentations/Sprint%200%20Presentation.mp4)
 
 ***
 
