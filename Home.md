@@ -69,6 +69,12 @@ Its a web application for enhanced meeting productivity that provides personaliz
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 <br />1c. [Watch Deliverable 1 Project Demo Video](https://www.youtube.com/watch?v=oufjMIN9ado) | [Click here to download mp4 File](https://www.youtube.com/watch?v=oufjMIN9ado)
 
+### Sprint 2
+1. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=bHkYTXRmths) | [Click here to download mp4 File](https://www.youtube.com/watch?v=bHkYTXRmths)
+<br />1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/9740adc2dcbe5da744928298d2607d2b92d9031a/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%202.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/9740adc2dcbe5da744928298d2607d2b92d9031a/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />1c. [Watch Deliverable 2 Project Demo Video](https://www.youtube.com/watch?v=L2bGzK9nSFI) | [Click here to download mp4 File](https://www.youtube.com/watch?v=L2bGzK9nSFI)
+
 ***
 
 ## Sprint Burndown Charts and Completed Tasks
@@ -80,6 +86,11 @@ Its a web application for enhanced meeting productivity that provides personaliz
 ### Sprint 1
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%200%20Completed%20Task.png)
+
+### Sprint 2
+
+1. [Sprint 2 Completed Tasks](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%200%20Completed%20Task.png)
+
 
 ***
 
@@ -93,6 +104,10 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 1. [Watch Deliverable 1 Retrospective Video](https://www.youtube.com/watch?v=3pvhkwKCYTU) | [Click here to download mp4 File](https://www.youtube.com/watch?v=3pvhkwKCYTU)
 
+### Sprint 2
+
+1. [Watch Deliverable 2 Retrospective Video](https://www.youtube.com/watch?v=hbNPsi_-4LE) | [Click here to download mp4 File](https://www.youtube.com/watch?v=hbNPsi_-4LE)
+
 ***
 
 ## Sprint Planning
@@ -100,6 +115,10 @@ Its a web application for enhanced meeting productivity that provides personaliz
 ### Sprint 1
 
 1. [Watch Deliverable 1 Sprint Planning Video](https://www.youtube.com/watch?v=fKnWMyxS9eI) | [Click here to download mp4 File](https://www.youtube.com/watch?v=fKnWMyxS9eI)
+
+### Sprint 2
+
+1. [Watch Deliverable 2 Sprint Planning Video](https://www.youtube.com/watch?v=Hql0mJAjRXk) | [Click here to download mp4 File](https://www.youtube.com/watch?v=Hql0mJAjRXk)
 
 ***
 
