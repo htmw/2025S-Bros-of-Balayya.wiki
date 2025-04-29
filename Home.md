@@ -52,6 +52,33 @@ Its a web application for enhanced meeting productivity that provides personaliz
  
 ***
 
+# Quick Recap Final Artifacts
+
+## Final MVP Demo
+
+* [Watch MVP Demo Video](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+* [Download MVP Demo Video](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+
+## Application Manual
+
+ ### User Manual
+
+* [View User Manual](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+* [Download User Manual](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+
+### Deployment Manual
+* [View Deployment Manual](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+* [Download Deployment Manual](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+
+### API Documentation
+* [View API Documentation](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+* [Download API Documentation](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+
+### Quick Recap Technical Paper
+* [View Technical Paper](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+* [Download Technical Paper](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+
+***
 
 # CS691 - Spring 2025 Deliverables
 
@@ -75,6 +102,12 @@ Its a web application for enhanced meeting productivity that provides personaliz
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/9740adc2dcbe5da744928298d2607d2b92d9031a/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />1c. [Watch Deliverable 2 Project Demo Video](https://www.youtube.com/watch?v=L2bGzK9nSFI) | [Click here to download mp4 File](https://www.youtube.com/watch?v=L2bGzK9nSFI)
 
+### Sprint 3
+1. [Watch Deliverable 3 Presentation Video](https://github.com/htmw/2025S-Bros-of-Balayya/wiki) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+<br />1a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/wiki">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br />1c. [Watch Deliverable 3 Project Demo Video](https://github.com/htmw/2025S-Bros-of-Balayya/wiki) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+
 ***
 
 ## Sprint Burndown Charts and Completed Tasks
@@ -90,6 +123,10 @@ Its a web application for enhanced meeting productivity that provides personaliz
 ### Sprint 2
 
 1. [Sprint 2 Completed Tasks](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%200%20Completed%20Task.png)
+
+### Sprint 3
+
+1. [Sprint 3 Completed Tasks](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
 
 
 ***
@@ -108,6 +145,10 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 1. [Watch Deliverable 2 Retrospective Video](https://www.youtube.com/watch?v=hbNPsi_-4LE) | [Click here to download mp4 File](https://www.youtube.com/watch?v=hbNPsi_-4LE)
 
+### Sprint 3
+
+1. [Watch Deliverable 3 Retrospective Video](https://github.com/htmw/2025S-Bros-of-Balayya/wiki) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+
 ***
 
 ## Sprint Planning
@@ -120,6 +161,10 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 1. [Watch Deliverable 2 Sprint Planning Video](https://www.youtube.com/watch?v=Hql0mJAjRXk) | [Click here to download mp4 File](https://www.youtube.com/watch?v=Hql0mJAjRXk)
 
+### Sprint 3
+
+1. [Watch Deliverable 3 Sprint Planning Video](https://github.com/htmw/2025S-Bros-of-Balayya/wiki) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+
 ***
 
 ## Team Working Agreement
@@ -129,32 +174,30 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ***
 
-### Design Diagram
+## Design Diagram
 
-[Architecture Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/Architecture%20Diagram.png)<br/>
-[Context Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/Context%20Diagram.png)<br/>
-[ER Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/ER%20Diagram.png)<br/>
-[Sequence Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/Sequence%20Diagram.png)<br/>
-[State Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/State%20Diagram.png)<br/>
-[Class Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/Class%20Diagram.png)
+* [Architecture Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/Architecture%20Diagram.png)<br/>
+* [Context Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/Context%20Diagram.png)<br/>
+* [ER Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/ER%20Diagram.png)<br/>
+* [Sequence Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/Sequence%20Diagram.png)<br/>
+* [State Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/State%20Diagram.png)<br/>
+* [Class Diagram](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Images/Design%20Diagrams/Class%20Diagram.png)
 
 ***
 
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Personas/Persona%201.png)
-<br/>
-[Persona 2](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Personas/Persona%202.png)
-<br/> 
-[Persona 3](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Personas/Persona%203.png)
 
-***
+* [Persona 1](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Personas/Persona%201.png)<br/>
+* [Persona 2](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Personas/Persona%202.png)<br/> 
+* [Persona 3](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Personas/Persona%203.png)
 
 ### User Stories
 
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/User%20Stories.xlsx) | <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
+* [View User Stories Spreadsheet as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/User%20Stories.xlsx) | <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Testcase.xlsx) | <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Testcase.xlsx">Download Test Cases as Excel Workbook</a>
+
+* [View Test Cases PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Testcase.xlsx) | <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Testcase.xlsx">Download Test Cases as Excel Workbook</a>
 
