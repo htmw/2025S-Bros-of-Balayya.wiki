@@ -56,27 +56,23 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ## Final MVP Demo
 
-* [Watch MVP Demo Video](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+* [Watch MVP Demo Video](https://www.youtube.com/watch?v=8LH5HwnJs1I)
 * [Download MVP Demo Video](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
 
 ## Application Manual
 
  ### User Manual
 
-* [View User Manual](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
-* [Download User Manual](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+* [View User Manual](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Quick%20Recap%20User%20Manual.pdf)
+* [Download User Manual](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Quick%20Recap%20User%20Manual.docx)
 
 ### Deployment Manual
-* [View Deployment Manual](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
-* [Download Deployment Manual](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
-
-### API Documentation
-* [View API Documentation](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
-* [Download API Documentation](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+* [View Deployment Manual](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Quick%20Recap%20Deployment%20Manual.pdf)
+* [Download Deployment Manual](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Quick%20Recap%20Deployment%20Manual.docx)
 
 ### Quick Recap Technical Paper
-* [View Technical Paper](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
-* [Download Technical Paper](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+* [View Technical Paper](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Quick%20Recap%20IEEE%20Paper.pdf)
+* [Download Technical Paper](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Quick%20Recap%20IEEE%20Paper.docx)
 
 ***
 
@@ -103,10 +99,10 @@ Its a web application for enhanced meeting productivity that provides personaliz
 <br />1c. [Watch Deliverable 2 Project Demo Video](https://www.youtube.com/watch?v=L2bGzK9nSFI) | [Click here to download mp4 File](https://www.youtube.com/watch?v=L2bGzK9nSFI)
 
 ### Sprint 3
-1. [Watch Deliverable 3 Presentation Video](https://github.com/htmw/2025S-Bros-of-Balayya/wiki) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
-<br />1a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
-<br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/wiki">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br />1c. [Watch Deliverable 3 Project Demo Video](https://github.com/htmw/2025S-Bros-of-Balayya/wiki) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+1. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=V0U-HF7MgeA) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+<br />1a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%203.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br />1c. [Watch Deliverable 3 Project Demo Video](https://www.youtube.com/watch?v=8LH5HwnJs1I) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
 
 ***
 
@@ -147,7 +143,7 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ### Sprint 3
 
-1. [Watch Deliverable 3 Retrospective Video](https://github.com/htmw/2025S-Bros-of-Balayya/wiki) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+1. [Watch Deliverable 3 Retrospective Video](https://www.youtube.com/watch?v=obbSmvMqaDI) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
 
 ***
 
@@ -163,7 +159,7 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ### Sprint 3
 
-1. [Watch Deliverable 3 Sprint Planning Video](https://github.com/htmw/2025S-Bros-of-Balayya/wiki) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+1. [Watch Deliverable 3 Sprint Planning Video](https://www.youtube.com/watch?v=aaw_o-oWxIk) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
 
 ***
 
@@ -195,9 +191,8 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ### User Stories
 
-* [View User Stories Spreadsheet as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/User%20Stories.xlsx) | <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
+* [View User Stories as Excel Workbook](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/User%20Stories.xlsx)
 
 ### Application Test Cases
 
-* [View Test Cases PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Testcase.xlsx) | <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Testcase.xlsx">Download Test Cases as Excel Workbook</a>
-
+* [View Test Cases as Excel Workbook](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Testcases.xlsx)
