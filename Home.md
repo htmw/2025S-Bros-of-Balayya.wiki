@@ -114,15 +114,15 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ### Sprint 1
 
-1. [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%201%20Burndown%20chart.png)
+1. [Sprint 1 Burndown Chart](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%201%20Burndown%20chart.png)
 
 ### Sprint 2
 
-1. [Sprint 2 Completed Tasks](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%202%20Burndown%20chart.png)
+1. [Sprint 2 Burndown Chart](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%202%20Burndown%20chart.png)
 
 ### Sprint 3
 
-1. [Sprint 3 Completed Tasks](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%203%20Burndown%20chart.png)
+1. [Sprint 3 Burndown Chart](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%203%20Burndown%20chart.png)
 
 
 ***
