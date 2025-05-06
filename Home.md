@@ -57,7 +57,7 @@ Its a web application for enhanced meeting productivity that provides personaliz
 ## Final MVP Demo
 
 * [Watch MVP Demo Video](https://www.youtube.com/watch?v=8LH5HwnJs1I)
-* [Download MVP Demo Video](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+* [Download MVP Demo Video](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Sprint%203%20Project%20demo.mp4)
 
 ## Application Manual
 
@@ -102,7 +102,7 @@ Its a web application for enhanced meeting productivity that provides personaliz
 1. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=V0U-HF7MgeA) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
 <br />1a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%203.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br />1c. [Watch Deliverable 3 Project Demo Video](https://www.youtube.com/watch?v=8LH5HwnJs1I) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+<br />1c. [Watch Deliverable 3 Project Demo Video](https://www.youtube.com/watch?v=8LH5HwnJs1I) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Sprint%203%20Project%20demo.mp4)
 
 ***
 
@@ -114,15 +114,15 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ### Sprint 1
 
-1. [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%200%20Completed%20Task.png)
+1. [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%201%20Burndown%20chart.png)
 
 ### Sprint 2
 
-1. [Sprint 2 Completed Tasks](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%200%20Completed%20Task.png)
+1. [Sprint 2 Completed Tasks](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%202%20Burndown%20chart.png)
 
 ### Sprint 3
 
-1. [Sprint 3 Completed Tasks](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+1. [Sprint 3 Completed Tasks](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Completed%20Tasks/Sprint%203%20Burndown%20chart.png)
 
 
 ***
