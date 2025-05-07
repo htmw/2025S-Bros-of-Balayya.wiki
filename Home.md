@@ -87,19 +87,19 @@ Its a web application for enhanced meeting productivity that provides personaliz
 <br />0b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 ### Sprint 1
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=kpHtKOfyXBk) | [Click here to download mp4 File](https://www.youtube.com/watch?v=kpHtKOfyXBk)
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=kpHtKOfyXBk) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Presentations/Sprint%201%20Presentation.mp4)
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%201.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-<br />1c. [Watch Deliverable 1 Project Demo Video](https://www.youtube.com/watch?v=oufjMIN9ado) | [Click here to download mp4 File](https://www.youtube.com/watch?v=oufjMIN9ado)
+<br />1c. [Watch Deliverable 1 Project Demo Video](https://www.youtube.com/watch?v=oufjMIN9ado) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Quick%20Recap%20Sprint%201%20Project%20Demo.mp4)
 
 ### Sprint 2
-1. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=bHkYTXRmths) | [Click here to download mp4 File](https://www.youtube.com/watch?v=bHkYTXRmths)
+1. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=bHkYTXRmths) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Presentations/Sprint%202%20Presentation.mp4)
 <br />1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/9740adc2dcbe5da744928298d2607d2b92d9031a/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%202.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/9740adc2dcbe5da744928298d2607d2b92d9031a/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br />1c. [Watch Deliverable 2 Project Demo Video](https://www.youtube.com/watch?v=L2bGzK9nSFI) | [Click here to download mp4 File](https://www.youtube.com/watch?v=L2bGzK9nSFI)
+<br />1c. [Watch Deliverable 2 Project Demo Video](https://www.youtube.com/watch?v=L2bGzK9nSFI) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Quick%20Recap%20Sprint%202%20Project%20Demo.mp4)
 
 ### Sprint 3
-1. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=V0U-HF7MgeA) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+1. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=V0U-HF7MgeA) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Presentations/Sprint%203%20Presentation.mp4)
 <br />1a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%203.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Powerpoint%20Presentations/Quick%20Recap%20Sprint%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />1c. [Watch Deliverable 3 Project Demo Video](https://www.youtube.com/watch?v=8LH5HwnJs1I) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Sprint%203%20Project%20demo.mp4)
@@ -135,15 +135,15 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Retrospective Video](https://www.youtube.com/watch?v=3pvhkwKCYTU) | [Click here to download mp4 File](https://www.youtube.com/watch?v=3pvhkwKCYTU)
+1. [Watch Deliverable 1 Retrospective Video](https://www.youtube.com/watch?v=3pvhkwKCYTU) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Retrospectives/Sprint%201%20Retrospective.mp4)
 
 ### Sprint 2
 
-1. [Watch Deliverable 2 Retrospective Video](https://www.youtube.com/watch?v=hbNPsi_-4LE) | [Click here to download mp4 File](https://www.youtube.com/watch?v=hbNPsi_-4LE)
+1. [Watch Deliverable 2 Retrospective Video](https://www.youtube.com/watch?v=hbNPsi_-4LE) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Retrospectives/Sprint%202%20Retrospective.mp4)
 
 ### Sprint 3
 
-1. [Watch Deliverable 3 Retrospective Video](https://www.youtube.com/watch?v=obbSmvMqaDI) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+1. [Watch Deliverable 3 Retrospective Video](https://www.youtube.com/watch?v=obbSmvMqaDI) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Retrospectives/Sprint%203%20Retrospective.mp4)
 
 ***
 
@@ -151,15 +151,15 @@ Its a web application for enhanced meeting productivity that provides personaliz
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Sprint Planning Video](https://www.youtube.com/watch?v=fKnWMyxS9eI) | [Click here to download mp4 File](https://www.youtube.com/watch?v=fKnWMyxS9eI)
+1. [Watch Deliverable 1 Sprint Planning Video](https://www.youtube.com/watch?v=fKnWMyxS9eI) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Sprint%201%20Planning.mp4)
 
 ### Sprint 2
 
-1. [Watch Deliverable 2 Sprint Planning Video](https://www.youtube.com/watch?v=Hql0mJAjRXk) | [Click here to download mp4 File](https://www.youtube.com/watch?v=Hql0mJAjRXk)
+1. [Watch Deliverable 2 Sprint Planning Video](https://www.youtube.com/watch?v=Hql0mJAjRXk) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Sprint%202%20Planning.mp4)
 
 ### Sprint 3
 
-1. [Watch Deliverable 3 Sprint Planning Video](https://www.youtube.com/watch?v=aaw_o-oWxIk) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/wiki)
+1. [Watch Deliverable 3 Sprint Planning Video](https://www.youtube.com/watch?v=aaw_o-oWxIk) | [Click here to download mp4 File](https://github.com/htmw/2025S-Bros-of-Balayya/blob/main/Documents/Videos/Sprint%203%20Planning.mp4)
 
 ***
 
